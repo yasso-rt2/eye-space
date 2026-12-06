@@ -1,3 +1,63 @@
-<img width="1328" height="871" alt="image" src="https://github.com/user-attachments/assets/9b87a582-ba71-4c00-a606-957f5db058ec" />
-<img width="1327" height="892" alt="image" src="https://github.com/user-attachments/assets/d37aa661-75d0-4277-810c-b6b9373fef02" />
-<img width="1323" height="888" alt="image" src="https://github.com/user-attachments/assets/c39e7a49-607e-4628-80b5-c7fb98ab2f5f" />
+# Eye → Space
+
+An ASCII animation made with Python (`tkinter` + `numpy`): an eye opens, blinks, then the camera zooms into the pupil and flies through space, where a nebula slowly turns into a heart.
+
+## Versions
+
+| File | Iris colour |
+|------|-------------|
+| `eyes_blue.py` | Blue |
+| `eyes_brown.py` | Brown |
+| `eyes_purple.py` | Purple |
+
+All three are the same animation. Only the iris colours change.
+
+## Requirements
+
+- Python 3.8+
+- `numpy` (`tkinter` is included with most Python installs)
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run
+
+```bash
+python eyes_purple.py
+```
+
+Stay on the same colour theme instead of cycling after each loop:
+
+```bash
+python eyes_purple.py --theme 0 --no-loop
+```
+
+## Options
+
+| Option | Description |
+|--------|-------------|
+| `--theme NAME\|N` | Colour theme by name or number |
+| `--list-themes` | Show the available themes |
+| `--rows N` | Number of text rows (default: fits your screen) |
+| `--fps N` | Frames per second (default: 30) |
+| `--no-loop` | Stay in space instead of fading out and looping |
+
+## Controls
+
+| Key | Action |
+|-----|--------|
+| `C` | Next colour theme |
+| `R` | Restart |
+| `Space` | Pause |
+| `Esc` | Quit |
+
+## Change the iris colour
+
+Open the theme in `THEMES` and edit these three lines (RGB values from 0 to 1):
+
+```python
+iris_a=_c(0.70, 0.28, 0.95),     # light iris colour
+iris_b=_c(0.20, 0.06, 0.45),     # dark outer edge
+iris_glow=_c(0.26, 0.06, 0.36),  # glow around the inner ring
+```
