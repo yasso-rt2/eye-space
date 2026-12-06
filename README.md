@@ -61,3 +61,8 @@ iris_a=_c(0.70, 0.28, 0.95),     # light iris colour
 iris_b=_c(0.20, 0.06, 0.45),     # dark outer edge
 iris_glow=_c(0.26, 0.06, 0.36),  # glow around the inner ring
 ```
+<img width="1328" height="871" alt="image" src="https://github.com/user-attachments/assets/7dc4a3a7-d1f0-49f1-aa50-afe5a103c7e4" />
+
+<img width="1327" height="892" alt="image" src="https://github.com/user-attachments/assets/46ebbf61-9fc0-4913-9615-2ed62faae6f4" />
+
+<img width="1323" height="888" alt="image" src="https://github.com/user-attachments/assets/289f326d-1436-40d6-98dc-5563af6de85d" />
